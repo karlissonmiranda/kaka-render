@@ -1,0 +1,44 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      comp: { description: 'composição', required: true }
+      frames: { description: 'total de quadros', required: true }
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      pedacos: ${{ steps.n.outputs.lista }}
+    steps:
+      - id: n
+        run: python3 -c "import math,json;print('lista='+json.dumps(list(range(math.ceil(${{ inputs.frames }}/120)))))" >> $GITHUB_OUTPUT
+  pedaco:
+    needs: plano
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        c: ${{ fromJson(needs.plano.outputs.pedacos) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --silent
+      - run: npx remotion browser ensure > /dev/null
+      - run: |
+          A=$(( ${{ matrix.c }} * 120 )); B=$(( A + 119 )); T=$(( ${{ inputs.frames }} - 1 )); [ $B -gt $T ] && B=$T
+          npx remotion render src/index.ts ${{ inputs.comp }} c$(printf %03d ${{ matrix.c }}).mp4 --frames=$A-$B --muted --props='{"mudo":true}' --concurrency=4 --crf=18 --log=error
+      - uses: actions/upload-artifact@v4
+        with: { name: 'pedaco-${{ matrix.c }}', path: 'c*.mp4', retention-days: 1 }
+  juntar:
+    needs: pedaco
+    runs-on: ubuntu-latest
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/download-artifact@v4
+        with: { path: pedacos, merge-multiple: true }
+      - run: |
+          ls pedacos/c*.mp4 | sort | sed "s/^/file '/;s/$/'/" > lista.txt
+          ffmpeg -v error -f concat -safe 0 -i lista.txt -c copy frames.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: frames, path: frames.mp4, retention-days: 1 }
