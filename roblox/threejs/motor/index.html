@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>criador-roblox — motor Three.js</title>
+<style>
+  @font-face { font-family: 'Montserrat'; font-weight: 900; src: url('/node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Montserrat'; font-weight: 800; src: url('/node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Montserrat'; font-weight: 700; src: url('/node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Montserrat'; font-weight: 600; src: url('/node_modules/@fontsource/montserrat/files/montserrat-latin-600-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Montserrat'; font-weight: 900; font-style: italic; src: url('/node_modules/@fontsource/montserrat/files/montserrat-latin-900-italic.woff2') format('woff2'); }
+  @font-face { font-family: 'Caveat'; font-weight: 700; src: url('/node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Special Elite'; font-weight: 400; src: url('/node_modules/@fontsource/special-elite/files/special-elite-latin-400-normal.woff2') format('woff2'); }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { Motor } from '/motor/motor.js';
+import { carregarRostos } from '/motor/r6.js';
+const q = new URLSearchParams(location.search);
+window.__erros = [];
+window.addEventListener('error', (e) => window.__erros.push(String(e.message)));
+window.preparar = async (op = {}) => {
+  await Promise.all(['900 40px Montserrat', '800 40px Montserrat', '700 40px Montserrat', '600 40px Montserrat', 'italic 900 40px Montserrat', '700 40px Caveat', '400 40px "Special Elite"'].map((f) => document.fonts.load(f)));
+  await carregarRostos('/assets/rostos/');
+  const nome = q.get('planos') || 'planos.js';
+  const planos = (await import('/ep/' + nome + '?v=' + Date.now())).default;
+  let tempos = null;
+  try { const r = await fetch('/ep/audio/tempos.json?v=' + Date.now()); if (r.ok) tempos = await r.json(); } catch (e) {}
+  if (!tempos && planos.tempos) tempos = planos.tempos;
+  if (q.get('cenas')) { const so = q.get('cenas').split(','); planos.cenas = Object.fromEntries(Object.entries(planos.cenas).filter(([k]) => so.includes(k))); }
+  window.M = new Motor(document.getElementById('c'), +(q.get('esc') || 1), ...(q.get('tam') ? q.get('tam').split('x').map(Number) : []));
+  return await window.M.preparar(planos, tempos, op);
+};
+window.renderFrame = (t, op = {}) => window.M.renderFrame(t, op);
+window.info = (t) => window.M.info(t);
+window.enviarQuadro = async (url) => {
+  const px = window.M.nucleo.ler(window.__buf || (window.__buf = new Uint8Array(window.M.nucleo.W * window.M.nucleo.H * 4)));
+  const r = await fetch(url, { method: 'POST', body: px });
+  if (!r.ok) throw new Error('falha ao enviar quadro: ' + (await r.text()));
+  return true;
+};
+// luminância média do quadro e dentro de caixas (para checar escuro demais e piscadas)
+window.lumas = (caixas = []) => {
+  const W = window.M.nucleo.W, H = window.M.nucleo.H, px = window.M.nucleo.ler(window.__buf || (window.__buf = new Uint8Array(W * H * 4)));
+  let s = 0, n = 0;
+  for (let y = 0; y < H; y += 8) for (let x = 0; x < W; x += 8) { const i = (y * W + x) * 4; s += 0.2126 * px[i] + 0.7152 * px[i + 1] + 0.0722 * px[i + 2]; n++; }
+  const out = { geral: s / n, caixas: [] };
+  for (const b of caixas) {
+    let ss = 0, nn = 0;
+    for (let y = Math.max(0, b.y0 | 0); y < Math.min(H, b.y1 | 0); y += 4) for (let x = Math.max(0, b.x0 | 0); x < Math.min(W, b.x1 | 0); x += 4) { const yy = H - 1 - y; const i = (yy * W + x) * 4; ss += 0.2126 * px[i] + 0.7152 * px[i + 1] + 0.0722 * px[i + 2]; nn++; }
+    out.caixas.push(nn ? ss / nn : null);
+  }
+  return out;
+};
+window.__carregado = true;
+</script>
+</body>
+</html>

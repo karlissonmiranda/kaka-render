@@ -1,0 +1,13 @@
+{
+  "name": "criador-roblox-motor",
+  "private": true,
+  "description": "Motor Three.js do criador-roblox: 3D em blocos estilo Roblox por codigo (Three.js no Chrome sem tela -> FFmpeg). Nenhum modelo baixado.",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/caveat": "^5.3.0",
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/special-elite": "^5.3.0",
+    "playwright-core": "^1.65.1",
+    "three": "^0.187.0"
+  }
+}

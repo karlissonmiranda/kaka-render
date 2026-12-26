@@ -1,0 +1,7 @@
+// mira.cjs <ep> [passo] — sem desenhar: onde cada ator visível cai na tela no começo/meio/fim de cada plano (px em 1080x1920) e no mundo
+const path = require('path'); const { abrir, argv } = require('./_servidor.cjs');
+(async () => { const op = argv(process.argv.slice(2)); const s = await abrir(path.resolve(op._[0]), {}); const cs = (process.env.ROBLOX_CENAS || '').split(',').filter(Boolean);
+  const r = await s.page.evaluate(([cs, so]) => { const M = window.M, o = []; for (const p of M.planos || M.P.planos) { if ((cs.length && !cs.includes(p.cena)) || (so && !so.includes(p.id.slice(0, 3)))) continue; const i = p.ini ?? p.t0, f = p.fim ?? p.t1; for (const k of [0.1, 0.55, 0.95]) { const t = i + (f - i) * k; const m = M.montar(t, { semRosto: true }); M.camera.updateMatrixWorld(true); const l = [];
+      for (const [id, a] of Object.entries(M.elenco)) if (a.raiz.visible) for (const n of ['olhos', 'maoE', 'maoD', 'peE']) { let q; try { q = a.ponto(n); } catch (e) { continue; } if (!q) continue; const c = q.clone().project(M.camera); l.push(id.slice(0, 4) + '.' + n + ' ' + Math.round((c.x + 1) * 540) + ',' + Math.round((1 - c.y) * 960) + (c.z > 1 ? ' ATRÁS' : '') + ' [' + q.toArray().map((v) => v.toFixed(1)) + ']'); }
+      o.push(p.id + ' ' + t.toFixed(2) + ' | ' + l.join(' | ')); } } return o; }, [cs, op.so ? String(op.so).split(',') : null]);
+  console.log(r.join('\n')); await s.fechar(); })().catch((e) => { console.error(String(e).slice(0, 900)); process.exit(1); });

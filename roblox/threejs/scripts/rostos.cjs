@@ -1,0 +1,7 @@
+// rostos.cjs <ep> [--fps 10]: onde fica o rosto de cada personagem visível ao longo do vídeo (px em 1080x1920), sem desenhar nada.
+// Grava <ep>/audio/rostos.json, usado pelo scripts/legenda.py pra legenda nunca passar em cima de rosto.
+const path = require('path'), fs = require('fs'); const { abrir, argv } = require('./_servidor.cjs');
+(async () => { const op = argv(process.argv.slice(2)), ep = path.resolve(op._[0]), fps = +(op.fps || 10); const s = await abrir(ep, {}); const { duracao, planos } = s.info; const o = [];
+  for (let a = 0; a < duracao; a += 5) o.push(...await s.page.evaluate(([a, b, fps]) => { const r = []; for (let t = a; t < b - 1e-6; t += 1 / fps) { const i = window.info(+t.toFixed(3));
+    r.push({ t: +t.toFixed(3), r: i.sujeitos.filter((x) => x.r > 25 && x.cx > -x.r && x.cx < 1080 + x.r && x.cy > -x.r && x.cy < 1920 + x.r).map((x) => [x.nome, Math.round(x.cx), Math.round(x.cy), Math.round(x.r)]), c: (i.caixas || []).filter((c) => c.tipo !== 'legenda').map((c) => [c.tipo, c.x0, c.y0, c.x1, c.y1].map((v) => (typeof v === 'number' ? Math.round(v) : v))) }); } return r; }, [a, Math.min(a + 5, duracao), fps]));
+  fs.writeFileSync(path.join(ep, 'audio', 'rostos.json'), JSON.stringify({ planos: planos.map((p) => [p.id, p.ini, p.fim]), q: o })); console.log(`OK rostos: ${o.length} momentos, ${planos.length} planos`); await s.fechar(); })().catch((e) => { console.error('ERRO', String(e).slice(0, 700)); process.exit(1); });

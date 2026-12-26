@@ -1,0 +1,5 @@
+// perfil.cjs <ep> <t> — quanto custa montar a cena e desenhar um quadro (triângulos, chamadas, tempo)
+const path = require('path'); const { abrir, argv } = require('./_servidor.cjs');
+(async () => { const op = argv(process.argv.slice(2)); const t0 = Date.now(); const s = await abrir(path.resolve(op._[0]), {}); console.log('montar', (Date.now() - t0) / 1000, 's', s.gl);
+  const r = await s.page.evaluate(async (t) => { const N = window.M.nucleo, o = []; const inf = N.renderer.info; inf.autoReset = false; for (let i = 0; i < 2; i++) { inf.reset(); const a = performance.now(); window.renderFrame(t, { amostras: 1, rapido: true }); N.ler(new Uint8Array(N.W * N.H * 4)); o.push([((performance.now() - a) / 1000).toFixed(1) + 's', inf.render.triangles, inf.render.calls]); }
+    let L = {}; window.M.cena.traverse((x) => { if (x.isLight && x.visible) L[x.type + (x.castShadow ? '*' : '')] = (L[x.type + (x.castShadow ? '*' : '')] || 0) + 1; }); return { o, L, geo: inf.memory }; }, +op._[1]); console.log(JSON.stringify(r)); await s.fechar(); })().catch((e) => { console.error(String(e).slice(0, 800)); process.exit(1); });

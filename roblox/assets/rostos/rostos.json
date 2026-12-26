@@ -1,0 +1,1913 @@
+{
+ "celula": 1024,
+ "grades": {
+  "olhos": 5,
+  "bocas": 5,
+  "sobrancelhas": 4,
+  "extras": 4,
+  "pelos": 4
+ },
+ "camadas": {
+  "olhos": {
+   "normal": 0,
+   "redondo": 1,
+   "arregalado": 2,
+   "feliz_fechado": 3,
+   "fechado": 4,
+   "apertado": 5,
+   "semicerrado": 6,
+   "bravo": 7,
+   "triste": 8,
+   "malvado": 9,
+   "olhando_esq": 10,
+   "olhando_dir": 11,
+   "olhando_cima": 12,
+   "vazio": 13,
+   "lacrimejando": 14,
+   "x": 15,
+   "piscando_esq": 16,
+   "piscando_dir": 17,
+   "olhando_baixo": 18,
+   "sonolento": 19,
+   "brilho": 20,
+   "coracoes": 21,
+   "perdido": 22,
+   "em_branco": 23,
+   "fundo": 24
+  },
+  "bocas": {
+   "sorriso": 0,
+   "sorrisao": 1,
+   "reta": 2,
+   "pequena": 3,
+   "o": 4,
+   "o_grande": 5,
+   "triste": 6,
+   "careta": 7,
+   "canto": 8,
+   "maligno": 9,
+   "tremida": 10,
+   "aberta_triste": 11,
+   "fala_a": 12,
+   "fala_e": 13,
+   "fala_o": 14,
+   "fala_m": 15,
+   "sorriso_timido": 16,
+   "bico": 17,
+   "suspiro": 18,
+   "bocejo": 19,
+   "grito_travado": 20,
+   "mordendo_labio": 21,
+   "lingua": 22,
+   "desdenho": 23
+  },
+  "sobrancelhas": {
+   "nenhuma": 0,
+   "neutra": 1,
+   "preocupada": 2,
+   "brava": 3,
+   "muito_brava": 4,
+   "alta": 5,
+   "desconfiada": 6,
+   "triste": 7,
+   "determinada": 8,
+   "assustada": 9,
+   "assimetrica": 10,
+   "caida": 11
+  },
+  "extras": {
+   "nenhum": 0,
+   "lagrimas": 1,
+   "rio": 2,
+   "bochecha": 3,
+   "suor": 4,
+   "lagrima_canto": 5,
+   "corado": 6,
+   "veia": 7,
+   "curativo": 8,
+   "olheiras": 9,
+   "brilhinhos": 10,
+   "susto": 11,
+   "duvida": 12,
+   "suor_duplo": 13,
+   "rubor_forte": 14,
+   "lagrimas_e_suor": 15
+  },
+  "pelos": {
+   "nenhum": 0,
+   "barba_cheia": 1,
+   "barba_curta": 2,
+   "barba_por_fazer": 3,
+   "cavanhaque": 4,
+   "mosca": 5,
+   "costeletas": 6,
+   "barba_rala": 7,
+   "bigode_grosso": 8,
+   "bigode_fino": 9,
+   "bigode_ferradura": 10,
+   "bigode_guidao": 11,
+   "bigodao": 12,
+   "bigode_por_fazer": 13
+  }
+ },
+ "extras_baixo": [
+  "bochecha",
+  "corado",
+  "olheiras",
+  "rubor_forte"
+ ],
+ "expressoes": {
+  "normal": [
+   "normal",
+   "sorriso",
+   "nenhuma",
+   "nenhum"
+  ],
+  "feliz": [
+   "feliz_fechado",
+   "sorrisao",
+   "nenhuma",
+   "bochecha"
+  ],
+  "surpreso": [
+   "redondo",
+   "o",
+   "alta",
+   "nenhum"
+  ],
+  "curioso": [
+   "redondo",
+   "pequena",
+   "desconfiada",
+   "nenhum"
+  ],
+  "medo": [
+   "arregalado",
+   "tremida",
+   "preocupada",
+   "suor"
+  ],
+  "congelado": [
+   "arregalado",
+   "reta",
+   "preocupada",
+   "nenhum"
+  ],
+  "grito": [
+   "arregalado",
+   "o_grande",
+   "preocupada",
+   "suor"
+  ],
+  "serio": [
+   "normal",
+   "reta",
+   "neutra",
+   "nenhum"
+  ],
+  "determinado": [
+   "normal",
+   "reta",
+   "determinada",
+   "nenhum"
+  ],
+  "desconfiado": [
+   "semicerrado",
+   "canto",
+   "desconfiada",
+   "nenhum"
+  ],
+  "triste": [
+   "triste",
+   "triste",
+   "triste",
+   "nenhum"
+  ],
+  "quase_chorando": [
+   "lacrimejando",
+   "tremida",
+   "triste",
+   "lagrima_canto"
+  ],
+  "choro": [
+   "apertado",
+   "aberta_triste",
+   "triste",
+   "lagrimas"
+  ],
+  "choro_alto": [
+   "apertado",
+   "aberta_triste",
+   "triste",
+   "rio"
+  ],
+  "raiva": [
+   "bravo",
+   "careta",
+   "muito_brava",
+   "veia"
+  ],
+  "sinistro": [
+   "malvado",
+   "maligno",
+   "brava",
+   "nenhum"
+  ],
+  "malvado": [
+   "malvado",
+   "canto",
+   "brava",
+   "nenhum"
+  ],
+  "aliviado": [
+   "fechado",
+   "sorriso",
+   "preocupada",
+   "nenhum"
+  ],
+  "cansado": [
+   "semicerrado",
+   "reta",
+   "neutra",
+   "olheiras"
+  ],
+  "envergonhado": [
+   "redondo",
+   "pequena",
+   "preocupada",
+   "corado"
+  ],
+  "dor": [
+   "apertado",
+   "careta",
+   "preocupada",
+   "suor"
+  ],
+  "desmaiado": [
+   "x",
+   "o",
+   "nenhuma",
+   "nenhum"
+  ],
+  "machucado": [
+   "normal",
+   "reta",
+   "determinada",
+   "curativo"
+  ],
+  "satisfacao": [
+   "fechado",
+   "sorriso_timido",
+   "neutra",
+   "nenhum"
+  ],
+  "contente": [
+   "normal",
+   "sorriso_timido",
+   "alta",
+   "bochecha"
+  ],
+  "rindo_baixinho": [
+   "feliz_fechado",
+   "pequena",
+   "alta",
+   "bochecha"
+  ],
+  "gargalhada": [
+   "feliz_fechado",
+   "o_grande",
+   "alta",
+   "bochecha"
+  ],
+  "caindo_na_risada": [
+   "apertado",
+   "sorrisao",
+   "alta",
+   "lagrimas"
+  ],
+  "orgulho": [
+   "semicerrado",
+   "sorriso",
+   "alta",
+   "nenhum"
+  ],
+  "radiante": [
+   "brilho",
+   "sorrisao",
+   "alta",
+   "brilhinhos"
+  ],
+  "empolgacao": [
+   "redondo",
+   "sorrisao",
+   "assustada",
+   "brilhinhos"
+  ],
+  "encantado": [
+   "brilho",
+   "o",
+   "alta",
+   "brilhinhos"
+  ],
+  "apaixonado": [
+   "coracoes",
+   "sorriso_timido",
+   "nenhuma",
+   "bochecha"
+  ],
+  "coracao_derretido": [
+   "coracoes",
+   "sorrisao",
+   "alta",
+   "brilhinhos"
+  ],
+  "saudade_feliz": [
+   "lacrimejando",
+   "sorriso",
+   "preocupada",
+   "corado"
+  ],
+  "agradecido": [
+   "fechado",
+   "sorriso",
+   "triste",
+   "bochecha"
+  ],
+  "ternura": [
+   "normal",
+   "sorriso_timido",
+   "triste",
+   "bochecha"
+  ],
+  "alivio_entre_lagrimas": [
+   "lacrimejando",
+   "sorriso",
+   "preocupada",
+   "lagrima_canto"
+  ],
+  "chorando_de_alegria": [
+   "feliz_fechado",
+   "sorrisao",
+   "preocupada",
+   "lagrimas"
+  ],
+  "susto": [
+   "arregalado",
+   "o",
+   "assustada",
+   "susto"
+  ],
+  "espanto": [
+   "arregalado",
+   "o_grande",
+   "assustada",
+   "susto"
+  ],
+  "choque_mudo": [
+   "em_branco",
+   "o",
+   "assustada",
+   "nenhum"
+  ],
+  "incredulo": [
+   "olhando_cima",
+   "fala_o",
+   "assimetrica",
+   "duvida"
+  ],
+  "impressionado": [
+   "redondo",
+   "fala_o",
+   "assustada",
+   "brilhinhos"
+  ],
+  "tensao": [
+   "olhando_esq",
+   "reta",
+   "preocupada",
+   "suor"
+  ],
+  "sobressalto": [
+   "arregalado",
+   "fala_o",
+   "preocupada",
+   "susto"
+  ],
+  "panico": [
+   "arregalado",
+   "grito_travado",
+   "assustada",
+   "suor_duplo"
+  ],
+  "terror_paralisante": [
+   "em_branco",
+   "tremida",
+   "assustada",
+   "suor_duplo"
+  ],
+  "hesitacao": [
+   "olhando_baixo",
+   "mordendo_labio",
+   "preocupada",
+   "suor"
+  ],
+  "ansiedade": [
+   "olhando_dir",
+   "tremida",
+   "preocupada",
+   "suor_duplo"
+  ],
+  "nervoso_disfarcando": [
+   "redondo",
+   "sorriso_timido",
+   "preocupada",
+   "suor"
+  ],
+  "vergonha_intensa": [
+   "apertado",
+   "tremida",
+   "preocupada",
+   "rubor_forte"
+  ],
+  "flagrado": [
+   "arregalado",
+   "mordendo_labio",
+   "assimetrica",
+   "suor"
+  ],
+  "grito_abafado": [
+   "apertado",
+   "grito_travado",
+   "muito_brava",
+   "suor"
+  ],
+  "em_alerta": [
+   "arregalado",
+   "fala_m",
+   "determinada",
+   "nenhum"
+  ],
+  "desanimo": [
+   "sonolento",
+   "triste",
+   "caida",
+   "olheiras"
+  ],
+  "decepcao": [
+   "olhando_baixo",
+   "triste",
+   "neutra",
+   "nenhum"
+  ],
+  "magoado": [
+   "lacrimejando",
+   "triste",
+   "triste",
+   "nenhum"
+  ],
+  "desolado": [
+   "vazio",
+   "aberta_triste",
+   "triste",
+   "lagrimas"
+  ],
+  "solucando": [
+   "apertado",
+   "tremida",
+   "triste",
+   "lagrimas"
+  ],
+  "choro_contido": [
+   "lacrimejando",
+   "fala_m",
+   "preocupada",
+   "nenhum"
+  ],
+  "choro_silencioso": [
+   "fechado",
+   "reta",
+   "triste",
+   "lagrima_canto"
+  ],
+  "choro_desesperado": [
+   "apertado",
+   "grito_travado",
+   "triste",
+   "rio"
+  ],
+  "implorando": [
+   "lacrimejando",
+   "aberta_triste",
+   "preocupada",
+   "lagrima_canto"
+  ],
+  "arrependido": [
+   "olhando_baixo",
+   "tremida",
+   "triste",
+   "nenhum"
+  ],
+  "cabisbaixo": [
+   "olhando_baixo",
+   "suspiro",
+   "caida",
+   "nenhum"
+  ],
+  "exausto": [
+   "sonolento",
+   "suspiro",
+   "caida",
+   "olheiras"
+  ],
+  "bocejando": [
+   "fechado",
+   "bocejo",
+   "alta",
+   "olheiras"
+  ],
+  "com_sono": [
+   "sonolento",
+   "bocejo",
+   "caida",
+   "nenhum"
+  ],
+  "dormindo": [
+   "fechado",
+   "fala_o",
+   "nenhuma",
+   "nenhum"
+  ],
+  "dor_contida": [
+   "fechado",
+   "careta",
+   "muito_brava",
+   "curativo"
+  ],
+  "irritado": [
+   "semicerrado",
+   "reta",
+   "brava",
+   "nenhum"
+  ],
+  "furioso": [
+   "bravo",
+   "grito_travado",
+   "muito_brava",
+   "veia"
+  ],
+  "raiva_contida": [
+   "bravo",
+   "fala_m",
+   "determinada",
+   "veia"
+  ],
+  "rosnando": [
+   "bravo",
+   "careta",
+   "determinada",
+   "nenhum"
+  ],
+  "revoltado": [
+   "arregalado",
+   "careta",
+   "muito_brava",
+   "veia"
+  ],
+  "fazendo_bico": [
+   "bravo",
+   "bico",
+   "brava",
+   "nenhum"
+  ],
+  "desprezo": [
+   "semicerrado",
+   "desdenho",
+   "assimetrica",
+   "nenhum"
+  ],
+  "desdem": [
+   "olhando_cima",
+   "desdenho",
+   "brava",
+   "nenhum"
+  ],
+  "deboche": [
+   "olhando_dir",
+   "canto",
+   "assimetrica",
+   "nenhum"
+  ],
+  "sarcastico": [
+   "semicerrado",
+   "canto",
+   "assimetrica",
+   "nenhum"
+  ],
+  "cumplice": [
+   "piscando_dir",
+   "canto",
+   "desconfiada",
+   "nenhum"
+  ],
+  "brincalhao": [
+   "piscando_esq",
+   "lingua",
+   "alta",
+   "bochecha"
+  ],
+  "provocando": [
+   "piscando_dir",
+   "lingua",
+   "brava",
+   "nenhum"
+  ],
+  "cara_de_nojo": [
+   "apertado",
+   "desdenho",
+   "brava",
+   "nenhum"
+  ],
+  "entediado": [
+   "semicerrado",
+   "suspiro",
+   "neutra",
+   "nenhum"
+  ],
+  "cetico": [
+   "olhando_esq",
+   "reta",
+   "assimetrica",
+   "duvida"
+  ],
+  "confuso": [
+   "perdido",
+   "suspiro",
+   "assimetrica",
+   "duvida"
+  ],
+  "pensativo": [
+   "olhando_cima",
+   "fala_m",
+   "desconfiada",
+   "nenhum"
+  ],
+  "olhando_a_esquerda": [
+   "olhando_esq",
+   "reta",
+   "neutra",
+   "nenhum"
+  ],
+  "olhando_a_direita": [
+   "olhando_dir",
+   "reta",
+   "neutra",
+   "nenhum"
+  ],
+  "olhando_para_cima": [
+   "olhando_cima",
+   "reta",
+   "neutra",
+   "nenhum"
+  ],
+  "olhando_para_baixo": [
+   "olhando_baixo",
+   "reta",
+   "neutra",
+   "nenhum"
+  ],
+  "piscando_a_esquerda": [
+   "piscando_esq",
+   "sorriso",
+   "neutra",
+   "nenhum"
+  ],
+  "piscando_a_direita": [
+   "piscando_dir",
+   "sorriso",
+   "neutra",
+   "nenhum"
+  ],
+  "distraido": [
+   "olhando_cima",
+   "pequena",
+   "caida",
+   "nenhum"
+  ],
+  "atordoado": [
+   "perdido",
+   "fala_o",
+   "alta",
+   "susto"
+  ],
+  "olhar_vazio": [
+   "vazio",
+   "reta",
+   "nenhuma",
+   "nenhum"
+  ],
+  "sem_reacao": [
+   "em_branco",
+   "reta",
+   "neutra",
+   "nenhum"
+  ],
+  "concentrado": [
+   "olhando_baixo",
+   "fala_m",
+   "determinada",
+   "nenhum"
+  ],
+  "fala_a": [
+   "normal",
+   "fala_a",
+   "neutra",
+   "nenhum"
+  ],
+  "fala_e": [
+   "normal",
+   "fala_e",
+   "neutra",
+   "nenhum"
+  ],
+  "fala_o": [
+   "normal",
+   "fala_o",
+   "neutra",
+   "nenhum"
+  ],
+  "fala_m": [
+   "normal",
+   "fala_m",
+   "neutra",
+   "nenhum"
+  ],
+  "sussurrando": [
+   "olhando_dir",
+   "fala_a",
+   "preocupada",
+   "nenhum"
+  ],
+  "falando_animado": [
+   "brilho",
+   "fala_a",
+   "alta",
+   "brilhinhos"
+  ],
+  "falando_com_raiva": [
+   "bravo",
+   "fala_a",
+   "muito_brava",
+   "veia"
+  ],
+  "falando_com_medo": [
+   "arregalado",
+   "fala_a",
+   "preocupada",
+   "suor"
+  ],
+  "sem_jeito": [
+   "olhando_esq",
+   "sorriso_timido",
+   "assimetrica",
+   "corado"
+  ],
+  "suando_frio": [
+   "arregalado",
+   "reta",
+   "determinada",
+   "suor_duplo"
+  ],
+  "chorando_de_nervoso": [
+   "lacrimejando",
+   "tremida",
+   "preocupada",
+   "lagrimas_e_suor"
+  ],
+  "fingindo_calma": [
+   "semicerrado",
+   "sorriso_timido",
+   "neutra",
+   "suor"
+  ],
+  "riso_sinistro": [
+   "malvado",
+   "maligno",
+   "muito_brava",
+   "veia"
+  ],
+  "azarado": [
+   "x",
+   "tremida",
+   "nenhuma",
+   "curativo"
+  ],
+  "silencio_desconfortavel": [
+   "olhando_dir",
+   "fala_m",
+   "caida",
+   "suor"
+  ],
+  "dor_de_cabeca": [
+   "apertado",
+   "triste",
+   "muito_brava",
+   "olheiras"
+  ],
+  "recem_acordado": [
+   "sonolento",
+   "pequena",
+   "neutra",
+   "olheiras"
+  ],
+  "sorriso_machucado": [
+   "normal",
+   "sorriso",
+   "determinada",
+   "curativo"
+  ],
+  "vergonha_disfarcada": [
+   "olhando_esq",
+   "canto",
+   "desconfiada",
+   "corado"
+  ],
+  "fundo": [
+   "fundo",
+   "reta",
+   "neutra",
+   "nenhum"
+  ],
+  "fundo_feliz": [
+   "fundo",
+   "sorriso",
+   "nenhuma",
+   "nenhum"
+  ],
+  "fundo_triste": [
+   "fundo",
+   "triste",
+   "triste",
+   "lagrima_canto"
+  ],
+  "fundo_decidido": [
+   "fundo",
+   "reta",
+   "determinada",
+   "nenhum"
+  ]
+ },
+ "grupos": {
+  "base": [
+   "normal",
+   "feliz",
+   "surpreso",
+   "curioso",
+   "medo",
+   "congelado",
+   "grito",
+   "serio",
+   "determinado",
+   "desconfiado",
+   "triste",
+   "quase_chorando",
+   "choro",
+   "choro_alto",
+   "raiva",
+   "sinistro",
+   "malvado",
+   "aliviado",
+   "cansado",
+   "envergonhado",
+   "dor",
+   "desmaiado",
+   "machucado",
+   "fundo",
+   "fundo_feliz",
+   "fundo_triste",
+   "fundo_decidido"
+  ],
+  "alegria": [
+   "satisfacao",
+   "contente",
+   "rindo_baixinho",
+   "gargalhada",
+   "caindo_na_risada",
+   "orgulho",
+   "radiante",
+   "empolgacao",
+   "encantado",
+   "apaixonado",
+   "coracao_derretido",
+   "saudade_feliz",
+   "agradecido",
+   "ternura",
+   "alivio_entre_lagrimas",
+   "chorando_de_alegria"
+  ],
+  "medo": [
+   "susto",
+   "espanto",
+   "choque_mudo",
+   "incredulo",
+   "impressionado",
+   "tensao",
+   "sobressalto",
+   "panico",
+   "terror_paralisante",
+   "hesitacao",
+   "ansiedade",
+   "nervoso_disfarcando",
+   "vergonha_intensa",
+   "flagrado",
+   "grito_abafado",
+   "em_alerta"
+  ],
+  "tristeza": [
+   "desanimo",
+   "decepcao",
+   "magoado",
+   "desolado",
+   "solucando",
+   "choro_contido",
+   "choro_silencioso",
+   "choro_desesperado",
+   "implorando",
+   "arrependido",
+   "cabisbaixo",
+   "exausto",
+   "bocejando",
+   "com_sono",
+   "dormindo",
+   "dor_contida"
+  ],
+  "raiva_ironia": [
+   "irritado",
+   "furioso",
+   "raiva_contida",
+   "rosnando",
+   "revoltado",
+   "fazendo_bico",
+   "desprezo",
+   "desdem",
+   "deboche",
+   "sarcastico",
+   "cumplice",
+   "brincalhao",
+   "provocando",
+   "cara_de_nojo",
+   "entediado",
+   "cetico",
+   "confuso",
+   "pensativo"
+  ],
+  "atuacao": [
+   "olhando_a_esquerda",
+   "olhando_a_direita",
+   "olhando_para_cima",
+   "olhando_para_baixo",
+   "piscando_a_esquerda",
+   "piscando_a_direita",
+   "distraido",
+   "atordoado",
+   "olhar_vazio",
+   "sem_reacao",
+   "concentrado",
+   "fala_a",
+   "fala_e",
+   "fala_o",
+   "fala_m",
+   "sussurrando",
+   "falando_animado",
+   "falando_com_raiva",
+   "falando_com_medo",
+   "sem_jeito",
+   "suando_frio",
+   "chorando_de_nervoso",
+   "fingindo_calma",
+   "riso_sinistro",
+   "azarado",
+   "silencio_desconfortavel",
+   "dor_de_cabeca",
+   "recem_acordado",
+   "sorriso_machucado",
+   "vergonha_disfarcada"
+  ]
+ },
+ "sequencias": {
+  "susto": [
+   [
+    0,
+    "congelado"
+   ],
+   [
+    0.13,
+    "sobressalto"
+   ],
+   [
+    0.5,
+    "panico"
+   ]
+  ],
+  "descoberta": [
+   [
+    0,
+    "curioso"
+   ],
+   [
+    0.45,
+    "incredulo"
+   ],
+   [
+    0.9,
+    "espanto"
+   ]
+  ],
+  "medo_crescente": [
+   [
+    0,
+    "tensao"
+   ],
+   [
+    0.6,
+    "medo"
+   ],
+   [
+    1.2,
+    "terror_paralisante"
+   ]
+  ],
+  "grito": [
+   [
+    0,
+    "congelado"
+   ],
+   [
+    0.2,
+    "grito"
+   ]
+  ],
+  "segurar_choro": [
+   [
+    0,
+    "magoado"
+   ],
+   [
+    0.5,
+    "quase_chorando"
+   ],
+   [
+    1.0,
+    "choro_contido"
+   ]
+  ],
+  "desabar": [
+   [
+    0,
+    "quase_chorando"
+   ],
+   [
+    0.45,
+    "choro"
+   ],
+   [
+    1.0,
+    "choro_alto"
+   ]
+  ],
+  "raiva_subindo": [
+   [
+    0,
+    "irritado"
+   ],
+   [
+    0.45,
+    "raiva_contida"
+   ],
+   [
+    0.9,
+    "furioso"
+   ]
+  ],
+  "alivio": [
+   [
+    0,
+    "tensao"
+   ],
+   [
+    0.35,
+    "aliviado"
+   ],
+   [
+    0.9,
+    "contente"
+   ]
+  ],
+  "flagrado": [
+   [
+    0,
+    "normal"
+   ],
+   [
+    0.13,
+    "flagrado"
+   ],
+   [
+    0.6,
+    "nervoso_disfarcando"
+   ]
+  ],
+  "mentira": [
+   [
+    0,
+    "fingindo_calma"
+   ],
+   [
+    0.7,
+    "suando_frio"
+   ]
+  ],
+  "virada_vilao": [
+   [
+    0,
+    "normal"
+   ],
+   [
+    0.4,
+    "cumplice"
+   ],
+   [
+    0.9,
+    "riso_sinistro"
+   ]
+  ],
+  "deboche": [
+   [
+    0,
+    "cetico"
+   ],
+   [
+    0.4,
+    "sarcastico"
+   ],
+   [
+    0.8,
+    "deboche"
+   ]
+  ],
+  "acordar": [
+   [
+    0,
+    "dormindo"
+   ],
+   [
+    0.6,
+    "recem_acordado"
+   ],
+   [
+    1.1,
+    "surpreso"
+   ]
+  ],
+  "ideia": [
+   [
+    0,
+    "pensativo"
+   ],
+   [
+    0.5,
+    "surpreso"
+   ],
+   [
+    0.75,
+    "radiante"
+   ]
+  ],
+  "desmaio": [
+   [
+    0,
+    "atordoado"
+   ],
+   [
+    0.35,
+    "desmaiado"
+   ]
+  ]
+ },
+ "escadas": {
+  "medo": [
+   "tensao",
+   "em_alerta",
+   "medo",
+   "susto",
+   "panico",
+   "terror_paralisante"
+  ],
+  "tristeza": [
+   "decepcao",
+   "magoado",
+   "quase_chorando",
+   "choro",
+   "choro_alto",
+   "choro_desesperado"
+  ],
+  "raiva": [
+   "irritado",
+   "raiva_contida",
+   "raiva",
+   "revoltado",
+   "furioso"
+  ],
+  "alegria": [
+   "contente",
+   "satisfacao",
+   "feliz",
+   "radiante",
+   "gargalhada"
+  ],
+  "surpresa": [
+   "curioso",
+   "surpreso",
+   "impressionado",
+   "espanto",
+   "choque_mudo"
+  ],
+  "vergonha": [
+   "sem_jeito",
+   "envergonhado",
+   "vergonha_disfarcada",
+   "vergonha_intensa"
+  ],
+  "cansaco": [
+   "entediado",
+   "cansado",
+   "com_sono",
+   "exausto",
+   "dormindo"
+  ],
+  "vilania": [
+   "desconfiado",
+   "malvado",
+   "sinistro",
+   "riso_sinistro"
+  ]
+ },
+ "limiar_geral": 3.5,
+ "leitura": {
+  "normal": {
+   "vs_normal": 0.0,
+   "vizinho": "sorriso_machucado",
+   "dist": 1.5
+  },
+  "feliz": {
+   "vs_normal": 3.8,
+   "vizinho": "chorando_de_alegria",
+   "dist": 2.5
+  },
+  "surpreso": {
+   "vs_normal": 5.7,
+   "vizinho": "impressionado",
+   "dist": 1.4
+  },
+  "curioso": {
+   "vs_normal": 5.1,
+   "vizinho": "pensativo",
+   "dist": 1.6
+  },
+  "medo": {
+   "vs_normal": 6.7,
+   "vizinho": "congelado",
+   "dist": 1.1
+  },
+  "congelado": {
+   "vs_normal": 6.3,
+   "vizinho": "medo",
+   "dist": 1.1
+  },
+  "grito": {
+   "vs_normal": 9.9,
+   "vizinho": "espanto",
+   "dist": 2.4
+  },
+  "serio": {
+   "vs_normal": 2.1,
+   "vizinho": "fala_m",
+   "dist": 0.4
+  },
+  "determinado": {
+   "vs_normal": 2.4,
+   "vizinho": "machucado",
+   "dist": 0.2
+  },
+  "desconfiado": {
+   "vs_normal": 3.1,
+   "vizinho": "cumplice",
+   "dist": 1.4
+  },
+  "triste": {
+   "vs_normal": 3.5,
+   "vizinho": "ternura",
+   "dist": 2.3
+  },
+  "quase_chorando": {
+   "vs_normal": 5.6,
+   "vizinho": "magoado",
+   "dist": 1.4
+  },
+  "choro": {
+   "vs_normal": 6.4,
+   "vizinho": "solucando",
+   "dist": 1.7
+  },
+  "choro_alto": {
+   "vs_normal": 8.2,
+   "vizinho": "choro_desesperado",
+   "dist": 2.1
+  },
+  "raiva": {
+   "vs_normal": 5.5,
+   "vizinho": "rosnando",
+   "dist": 1.6
+  },
+  "sinistro": {
+   "vs_normal": 5.5,
+   "vizinho": "riso_sinistro",
+   "dist": 1.2
+  },
+  "malvado": {
+   "vs_normal": 4.8,
+   "vizinho": "sinistro",
+   "dist": 2.2
+  },
+  "aliviado": {
+   "vs_normal": 3.0,
+   "vizinho": "agradecido",
+   "dist": 0.7
+  },
+  "cansado": {
+   "vs_normal": 3.3,
+   "vizinho": "entediado",
+   "dist": 1.0
+  },
+  "envergonhado": {
+   "vs_normal": 6.0,
+   "vizinho": "nervoso_disfarcando",
+   "dist": 1.6
+  },
+  "dor": {
+   "vs_normal": 5.9,
+   "vizinho": "rosnando",
+   "dist": 3.6
+  },
+  "desmaiado": {
+   "vs_normal": 3.7,
+   "vizinho": "azarado",
+   "dist": 1.8
+  },
+  "machucado": {
+   "vs_normal": 2.6,
+   "vizinho": "determinado",
+   "dist": 0.2
+  },
+  "satisfacao": {
+   "vs_normal": 4.1,
+   "vizinho": "fingindo_calma",
+   "dist": 1.6
+  },
+  "contente": {
+   "vs_normal": 2.3,
+   "vizinho": "ternura",
+   "dist": 1.6
+  },
+  "rindo_baixinho": {
+   "vs_normal": 4.9,
+   "vizinho": "feliz",
+   "dist": 2.7
+  },
+  "gargalhada": {
+   "vs_normal": 8.0,
+   "vizinho": "bocejando",
+   "dist": 2.7
+  },
+  "caindo_na_risada": {
+   "vs_normal": 5.5,
+   "vizinho": "chorando_de_alegria",
+   "dist": 2.9
+  },
+  "orgulho": {
+   "vs_normal": 1.9,
+   "vizinho": "normal",
+   "dist": 1.9
+  },
+  "radiante": {
+   "vs_normal": 3.9,
+   "vizinho": "falando_animado",
+   "dist": 1.7
+  },
+  "empolgacao": {
+   "vs_normal": 5.2,
+   "vizinho": "impressionado",
+   "dist": 1.9
+  },
+  "encantado": {
+   "vs_normal": 4.5,
+   "vizinho": "falando_animado",
+   "dist": 1.3
+  },
+  "apaixonado": {
+   "vs_normal": 3.3,
+   "vizinho": "dormindo",
+   "dist": 2.8
+  },
+  "coracao_derretido": {
+   "vs_normal": 4.3,
+   "vizinho": "radiante",
+   "dist": 2.1
+  },
+  "saudade_feliz": {
+   "vs_normal": 5.1,
+   "vizinho": "alivio_entre_lagrimas",
+   "dist": 0.9
+  },
+  "agradecido": {
+   "vs_normal": 3.4,
+   "vizinho": "aliviado",
+   "dist": 0.7
+  },
+  "ternura": {
+   "vs_normal": 2.4,
+   "vizinho": "contente",
+   "dist": 1.6
+  },
+  "alivio_entre_lagrimas": {
+   "vs_normal": 4.4,
+   "vizinho": "saudade_feliz",
+   "dist": 0.9
+  },
+  "chorando_de_alegria": {
+   "vs_normal": 5.9,
+   "vizinho": "feliz",
+   "dist": 2.5
+  },
+  "susto": {
+   "vs_normal": 7.4,
+   "vizinho": "sobressalto",
+   "dist": 2.7
+  },
+  "espanto": {
+   "vs_normal": 10.0,
+   "vizinho": "grito",
+   "dist": 2.4
+  },
+  "choque_mudo": {
+   "vs_normal": 6.3,
+   "vizinho": "surpreso",
+   "dist": 1.6
+  },
+  "incredulo": {
+   "vs_normal": 5.8,
+   "vizinho": "confuso",
+   "dist": 1.9
+  },
+  "impressionado": {
+   "vs_normal": 5.5,
+   "vizinho": "surpreso",
+   "dist": 1.4
+  },
+  "tensao": {
+   "vs_normal": 5.5,
+   "vizinho": "olhando_a_esquerda",
+   "dist": 1.1
+  },
+  "sobressalto": {
+   "vs_normal": 7.1,
+   "vizinho": "falando_com_medo",
+   "dist": 1.5
+  },
+  "panico": {
+   "vs_normal": 8.4,
+   "vizinho": "susto",
+   "dist": 3.2
+  },
+  "terror_paralisante": {
+   "vs_normal": 6.1,
+   "vizinho": "choque_mudo",
+   "dist": 2.0
+  },
+  "hesitacao": {
+   "vs_normal": 5.3,
+   "vizinho": "arrependido",
+   "dist": 1.8
+  },
+  "ansiedade": {
+   "vs_normal": 5.7,
+   "vizinho": "sussurrando",
+   "dist": 1.7
+  },
+  "nervoso_disfarcando": {
+   "vs_normal": 5.1,
+   "vizinho": "envergonhado",
+   "dist": 1.6
+  },
+  "vergonha_intensa": {
+   "vs_normal": 5.7,
+   "vizinho": "solucando",
+   "dist": 2.8
+  },
+  "flagrado": {
+   "vs_normal": 6.6,
+   "vizinho": "falando_com_medo",
+   "dist": 2.1
+  },
+  "grito_abafado": {
+   "vs_normal": 6.6,
+   "vizinho": "furioso",
+   "dist": 2.4
+  },
+  "em_alerta": {
+   "vs_normal": 6.7,
+   "vizinho": "suando_frio",
+   "dist": 0.8
+  },
+  "desanimo": {
+   "vs_normal": 4.1,
+   "vizinho": "exausto",
+   "dist": 1.0
+  },
+  "decepcao": {
+   "vs_normal": 5.3,
+   "vizinho": "olhando_para_baixo",
+   "dist": 0.8
+  },
+  "magoado": {
+   "vs_normal": 5.7,
+   "vizinho": "choro_contido",
+   "dist": 1.1
+  },
+  "desolado": {
+   "vs_normal": 5.7,
+   "vizinho": "choro",
+   "dist": 2.6
+  },
+  "solucando": {
+   "vs_normal": 5.5,
+   "vizinho": "choro",
+   "dist": 1.7
+  },
+  "choro_contido": {
+   "vs_normal": 5.4,
+   "vizinho": "magoado",
+   "dist": 1.1
+  },
+  "choro_silencioso": {
+   "vs_normal": 4.5,
+   "vizinho": "agradecido",
+   "dist": 1.6
+  },
+  "choro_desesperado": {
+   "vs_normal": 9.0,
+   "vizinho": "choro_alto",
+   "dist": 2.1
+  },
+  "implorando": {
+   "vs_normal": 6.4,
+   "vizinho": "choro_contido",
+   "dist": 1.5
+  },
+  "arrependido": {
+   "vs_normal": 5.1,
+   "vizinho": "olhando_para_baixo",
+   "dist": 1.8
+  },
+  "cabisbaixo": {
+   "vs_normal": 5.0,
+   "vizinho": "concentrado",
+   "dist": 2.1
+  },
+  "exausto": {
+   "vs_normal": 3.8,
+   "vizinho": "desanimo",
+   "dist": 1.0
+  },
+  "bocejando": {
+   "vs_normal": 7.4,
+   "vizinho": "gargalhada",
+   "dist": 2.7
+  },
+  "com_sono": {
+   "vs_normal": 6.7,
+   "vizinho": "bocejando",
+   "dist": 3.6
+  },
+  "dormindo": {
+   "vs_normal": 3.6,
+   "vizinho": "satisfacao",
+   "dist": 2.0
+  },
+  "dor_contida": {
+   "vs_normal": 6.5,
+   "vizinho": "raiva",
+   "dist": 2.7
+  },
+  "irritado": {
+   "vs_normal": 3.1,
+   "vizinho": "cansado",
+   "dist": 1.2
+  },
+  "furioso": {
+   "vs_normal": 5.6,
+   "vizinho": "grito_abafado",
+   "dist": 2.4
+  },
+  "raiva_contida": {
+   "vs_normal": 3.8,
+   "vizinho": "fazendo_bico",
+   "dist": 1.5
+  },
+  "rosnando": {
+   "vs_normal": 4.9,
+   "vizinho": "raiva",
+   "dist": 1.6
+  },
+  "revoltado": {
+   "vs_normal": 8.7,
+   "vizinho": "dor_contida",
+   "dist": 3.2
+  },
+  "fazendo_bico": {
+   "vs_normal": 3.0,
+   "vizinho": "raiva_contida",
+   "dist": 1.5
+  },
+  "desprezo": {
+   "vs_normal": 3.1,
+   "vizinho": "sarcastico",
+   "dist": 1.2
+  },
+  "desdem": {
+   "vs_normal": 5.2,
+   "vizinho": "olhando_para_cima",
+   "dist": 1.6
+  },
+  "deboche": {
+   "vs_normal": 5.3,
+   "vizinho": "olhando_a_direita",
+   "dist": 2.3
+  },
+  "sarcastico": {
+   "vs_normal": 3.1,
+   "vizinho": "desprezo",
+   "dist": 1.2
+  },
+  "cumplice": {
+   "vs_normal": 3.3,
+   "vizinho": "desconfiado",
+   "dist": 1.4
+  },
+  "brincalhao": {
+   "vs_normal": 4.6,
+   "vizinho": "contente",
+   "dist": 2.8
+  },
+  "provocando": {
+   "vs_normal": 4.3,
+   "vizinho": "fazendo_bico",
+   "dist": 3.2
+  },
+  "cara_de_nojo": {
+   "vs_normal": 4.2,
+   "vizinho": "dor_de_cabeca",
+   "dist": 2.0
+  },
+  "entediado": {
+   "vs_normal": 3.2,
+   "vizinho": "fingindo_calma",
+   "dist": 0.7
+  },
+  "cetico": {
+   "vs_normal": 5.5,
+   "vizinho": "olhando_a_esquerda",
+   "dist": 1.7
+  },
+  "confuso": {
+   "vs_normal": 5.5,
+   "vizinho": "incredulo",
+   "dist": 1.9
+  },
+  "pensativo": {
+   "vs_normal": 5.2,
+   "vizinho": "curioso",
+   "dist": 1.6
+  },
+  "olhando_a_esquerda": {
+   "vs_normal": 5.3,
+   "vizinho": "sem_reacao",
+   "dist": 1.0
+  },
+  "olhando_a_direita": {
+   "vs_normal": 5.3,
+   "vizinho": "sem_reacao",
+   "dist": 1.0
+  },
+  "olhando_para_cima": {
+   "vs_normal": 5.2,
+   "vizinho": "sem_reacao",
+   "dist": 1.0
+  },
+  "olhando_para_baixo": {
+   "vs_normal": 4.9,
+   "vizinho": "decepcao",
+   "dist": 0.8
+  },
+  "piscando_a_esquerda": {
+   "vs_normal": 2.1,
+   "vizinho": "fala_e",
+   "dist": 2.1
+  },
+  "piscando_a_direita": {
+   "vs_normal": 2.2,
+   "vizinho": "fala_e",
+   "dist": 2.1
+  },
+  "distraido": {
+   "vs_normal": 5.3,
+   "vizinho": "pensativo",
+   "dist": 1.9
+  },
+  "atordoado": {
+   "vs_normal": 5.9,
+   "vizinho": "confuso",
+   "dist": 2.2
+  },
+  "olhar_vazio": {
+   "vs_normal": 2.4,
+   "vizinho": "serio",
+   "dist": 2.3
+  },
+  "sem_reacao": {
+   "vs_normal": 5.7,
+   "vizinho": "olhando_para_baixo",
+   "dist": 0.9
+  },
+  "concentrado": {
+   "vs_normal": 5.3,
+   "vizinho": "olhando_para_baixo",
+   "dist": 1.3
+  },
+  "fala_a": {
+   "vs_normal": 2.2,
+   "vizinho": "fala_e",
+   "dist": 0.8
+  },
+  "fala_e": {
+   "vs_normal": 1.9,
+   "vizinho": "fala_a",
+   "dist": 0.8
+  },
+  "fala_o": {
+   "vs_normal": 2.5,
+   "vizinho": "fala_m",
+   "dist": 1.0
+  },
+  "fala_m": {
+   "vs_normal": 2.2,
+   "vizinho": "serio",
+   "dist": 0.4
+  },
+  "sussurrando": {
+   "vs_normal": 5.4,
+   "vizinho": "ansiedade",
+   "dist": 1.7
+  },
+  "falando_animado": {
+   "vs_normal": 3.9,
+   "vizinho": "encantado",
+   "dist": 1.3
+  },
+  "falando_com_raiva": {
+   "vs_normal": 4.1,
+   "vizinho": "fazendo_bico",
+   "dist": 2.1
+  },
+  "falando_com_medo": {
+   "vs_normal": 6.7,
+   "vizinho": "medo",
+   "dist": 1.4
+  },
+  "sem_jeito": {
+   "vs_normal": 6.1,
+   "vizinho": "cetico",
+   "dist": 1.8
+  },
+  "suando_frio": {
+   "vs_normal": 6.9,
+   "vizinho": "em_alerta",
+   "dist": 0.8
+  },
+  "chorando_de_nervoso": {
+   "vs_normal": 6.8,
+   "vizinho": "quase_chorando",
+   "dist": 1.8
+  },
+  "fingindo_calma": {
+   "vs_normal": 3.3,
+   "vizinho": "entediado",
+   "dist": 0.7
+  },
+  "riso_sinistro": {
+   "vs_normal": 6.3,
+   "vizinho": "sinistro",
+   "dist": 1.2
+  },
+  "azarado": {
+   "vs_normal": 3.2,
+   "vizinho": "desmaiado",
+   "dist": 1.8
+  },
+  "silencio_desconfortavel": {
+   "vs_normal": 5.5,
+   "vizinho": "distraido",
+   "dist": 2.1
+  },
+  "dor_de_cabeca": {
+   "vs_normal": 5.1,
+   "vizinho": "cara_de_nojo",
+   "dist": 2.0
+  },
+  "recem_acordado": {
+   "vs_normal": 4.0,
+   "vizinho": "entediado",
+   "dist": 1.3
+  },
+  "sorriso_machucado": {
+   "vs_normal": 1.5,
+   "vizinho": "machucado",
+   "dist": 1.1
+  },
+  "vergonha_disfarcada": {
+   "vs_normal": 6.2,
+   "vizinho": "sem_jeito",
+   "dist": 2.6
+  },
+  "fundo": {
+   "vs_normal": 4.3,
+   "vizinho": "fundo_decidido",
+   "dist": 0.8
+  },
+  "fundo_feliz": {
+   "vs_normal": 2.2,
+   "vizinho": "fundo",
+   "dist": 2.1
+  },
+  "fundo_triste": {
+   "vs_normal": 5.0,
+   "vizinho": "fundo",
+   "dist": 2.1
+  },
+  "fundo_decidido": {
+   "vs_normal": 4.6,
+   "vizinho": "fundo",
+   "dist": 0.8
+  }
+ },
+ "pelo_tipo": {
+  "barba_cheia": "barba",
+  "barba_curta": "barba",
+  "barba_por_fazer": "barba",
+  "cavanhaque": "barba",
+  "mosca": "barba",
+  "costeletas": "barba",
+  "barba_rala": "barba",
+  "bigode_grosso": "bigode",
+  "bigode_fino": "bigode",
+  "bigode_ferradura": "bigode",
+  "bigode_guidao": "bigode",
+  "bigodao": "bigode",
+  "bigode_por_fazer": "bigode"
+ },
+ "estilos_pelo": {
+  "bigode": "bigode_grosso",
+  "lenhador": "barba_cheia+bigode_grosso",
+  "vovo": "barba_cheia+bigodao",
+  "capitao": "barba_curta+bigode_grosso",
+  "barba_curta": "barba_curta",
+  "malandro": "bigode_fino",
+  "motoqueiro": "bigode_ferradura",
+  "cavalheiro": "bigode_guidao",
+  "morsa": "bigodao",
+  "cavanhaque": "cavanhaque+bigode_grosso",
+  "cavanhaque_so": "cavanhaque",
+  "barba_por_fazer": "barba_por_fazer+bigode_por_fazer",
+  "costeletas": "costeletas",
+  "rapaz": "barba_rala",
+  "mosca": "mosca"
+ },
+ "cores_pelo": {
+  "preto": "#1b1612",
+  "castanho": "#4a2e1a",
+  "ruivo": "#a4441a",
+  "loiro": "#d2a95a",
+  "grisalho": "#8f9094",
+  "branco": "#e6e6e6"
+ },
+ "pelos_quadro_m": 0.64
+}
